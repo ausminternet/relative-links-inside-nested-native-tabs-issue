@@ -7,7 +7,7 @@ export default function TabOneScreen() {
     <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
       <Text>Tab One</Text>
 
-      <Link href="./example" asChild>
+      <Link href="./example-one" asChild>
         <Button title="Open example one relative" />
       </Link>
       <Link href="/tabs/one/example-one" asChild>
